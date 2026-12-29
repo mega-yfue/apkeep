@@ -18,7 +18,7 @@ gpapi = "6"
 tokio-dl-stream-to-disk = { version = "1", features = ["sha256sum"] }
 tempfile = "3"
 dirs = "6"
-zip = "8"
+zip = "9"
 cryptographic-message-syntax = "0.28"
 ring = "0.17"
 x509-certificate = "0.25"
